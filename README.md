@@ -8,7 +8,7 @@ Every winter, cities like Delhi, Lahore and Dhaka sit under a layer of smog for 
 
 This app answers those questions. It takes the hourly pollution forecast for where you live, considers who is in your family, and turns that into a short plan for the day. It's meant to be calm, readable and usable by anyone in the house.
 
-**Demo video:** _add your YouTube (unlisted) or Google Drive link here_
+**Demo video:** [DEMO VIDEO](https://youtu.be/RnUx1ruC1FQ)
 
 ---
 
