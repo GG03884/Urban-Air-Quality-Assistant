@@ -4,7 +4,7 @@ Every winter, cities like Delhi, Lahore and Dhaka sit under a layer of smog for 
 
 - *When is it okay to step out today?*
 - *Should I open the windows?*
-- *What can I do at home if I can't afford a purifier?*
+- *What can I do at home if I don't have a purifier?*
 
 This app answers those questions. It takes the hourly pollution forecast for where you live, considers who is in your family, and turns that into a short plan for the day. It's meant to be calm, readable and usable by anyone in the house.
 
